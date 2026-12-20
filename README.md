@@ -41,7 +41,7 @@ The project uses the following mathematical formulas:
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Jamalabdiwahab/Temperature-Converter.git
 ```
 
 ### 2. Navigate to the project directory
